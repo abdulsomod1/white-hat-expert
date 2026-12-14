@@ -66,7 +66,7 @@ if (mainContent && !document.querySelector("#contact")) {
         <h2>Let’s make your<br /><span>digital world safer.</span></h2>
         <p>Reach out directly through the channel that works best for you. We’ll point you toward responsible, authorized support.</p>
         <div class="contact-options" aria-label="Contact Cyberlensgroup">
-          <a class="contact-method" href="mailto:Cyberlensgroup@gmail.com">
+          <a class="contact-method" href="mailto:Cyberlens.group.support@gmail.com">
             <span class="contact-method-icon icon-email" aria-hidden="true">@</span>
             <span class="contact-method-copy"><strong>Email</strong><small>Send us an email</small></span>
             <span class="method-arrow" aria-hidden="true">↗</span>
@@ -160,7 +160,7 @@ if (requestForm) {
       "",
       `Message: ${formData.get("message")}`,
     ].join("\n");
-    const mailto = `mailto:Cyberlensgroup@gmail.com?subject=${encodeURIComponent(subject)}&body=${encodeURIComponent(body)}`;
+    const mailto = `mailto:Cyberlens.group.support@gmail.com?subject=${encodeURIComponent(subject)}&body=${encodeURIComponent(body)}`;
 
     const feedback = document.querySelector("#request-feedback");
     if (feedback) {
