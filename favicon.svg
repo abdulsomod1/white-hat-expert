@@ -1,12 +1,12 @@
 <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64">
   <defs>
     <linearGradient id="hatbg" x1="8" y1="6" x2="56" y2="58" gradientUnits="userSpaceOnUse">
-      <stop stop-color="#2563eb" />
-      <stop offset="1" stop-color="#1d4ed8" />
+      <stop stop-color="#E3B23C" />
+      <stop offset="1" stop-color="#A87E14" />
     </linearGradient>
   </defs>
   <rect x="2" y="2" width="60" height="60" rx="16" fill="url(#hatbg)" />
   <path d="M14 42.6c0-1.7 1.4-3.1 3.1-3.1h29.8c1.7 0 3.1 1.4 3.1 3.1s-1.4 3.1-3.1 3.1H17.1c-1.7 0-3.1-1.4-3.1-3.1Z" fill="#fff" />
   <path d="M20.8 39.5c-.4-5.6.7-11.2 3-16.3.9-1.9 2.8-3.1 4.9-3.1h6.6c2.1 0 4 1.2 4.9 3.1 2.3 5.1 3.4 10.7 3 16.3H20.8Z" fill="#fff" />
-  <path d="M21.6 32.4h20.8" stroke="#1d4ed8" stroke-width="3.4" stroke-linecap="round" />
+  <path d="M21.6 32.4h20.8" stroke="#A87E14" stroke-width="3.4" stroke-linecap="round" />
 </svg>
