@@ -67,25 +67,25 @@ if (mainContent && !document.querySelector("#contact")) {
           <h2>Let’s make your<br /><span>digital world safer.</span></h2>
           <p class="contact-lead">Reach out through the channel that works best for you. Every request is handled in confidence by our professional team.</p>
         <div class="contact-options" aria-label="Contact White Hat Expert">
-          <a class="contact-method" href="mailto:Cyberlens.group.support@gmail.com">
+          <a class="contact-method" href="mailto:Whitehat244@gmail.com">
             <span class="contact-method-icon icon-email" aria-hidden="true">@</span>
-            <span class="contact-method-copy"><strong>Email</strong><small>Send us an email</small></span>
+            <span class="contact-method-copy"><strong>Gmail</strong><small>Email us</small></span>
           </a>
-          <a class="contact-method" href="tel:+13054646467">
+          <a class="contact-method" href="tel:+12562412838">
             <span class="contact-method-icon icon-phone" aria-hidden="true">☎</span>
-            <span class="contact-method-copy"><strong>Call</strong><small>Call our team</small></span>
+            <span class="contact-method-copy"><strong>Call</strong><small>Call us</small></span>
           </a>
-          <a class="contact-method" href="https://wa.me/13054646467" target="_blank" rel="noopener noreferrer">
-            <span class="contact-method-icon icon-whatsapp" aria-hidden="true">WA</span>
-            <span class="contact-method-copy"><strong>WhatsApp</strong><small>Message our team</small></span>
+          <a class="contact-method" href="sms:+17273587742">
+            <span class="contact-method-icon icon-whatsapp" aria-hidden="true">SMS</span>
+            <span class="contact-method-copy"><strong>Text</strong><small>Text us</small></span>
           </a>
-          <a class="contact-method" href="https://signal.me/#p/+13054646467" target="_blank" rel="noopener noreferrer">
+          <a class="contact-method" href="https://signal.me/#p/+17273587742" target="_blank" rel="noopener noreferrer">
             <span class="contact-method-icon icon-signal" aria-hidden="true">S</span>
-            <span class="contact-method-copy"><strong>Signal</strong><small>Message our team</small></span>
+            <span class="contact-method-copy"><strong>Signal</strong><small>Message us on Signal</small></span>
           </a>
-          <a class="contact-method" href="https://t.me/+13054646467" target="_blank" rel="noopener noreferrer">
+          <a class="contact-method" href="https://t.me/Whitehat_244" target="_blank" rel="noopener noreferrer">
             <span class="contact-method-icon icon-telegram" aria-hidden="true">TG</span>
-            <span class="contact-method-copy"><strong>Telegram</strong><small>Message our team</small></span>
+            <span class="contact-method-copy"><strong>Telegram</strong><small>Message us on Telegram</small></span>
           </a>
         </div>
           <p class="contact-safety-note"><span class="safety-icon" aria-hidden="true">✓</span> We provide spying and recovery services within legal boundaries.</p>
@@ -164,7 +164,7 @@ if (requestForm) {
       "",
       `Message: ${formData.get("message")}`,
     ].join("\n");
-    const mailto = `mailto:Cyberlens.group.support@gmail.com?subject=${encodeURIComponent(subject)}&body=${encodeURIComponent(body)}`;
+    const mailto = `mailto:Whitehat244@gmail.com?subject=${encodeURIComponent(subject)}&body=${encodeURIComponent(body)}`;
 
     const feedback = document.querySelector("#request-feedback");
     if (feedback) {
