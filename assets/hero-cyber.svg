@@ -1,0 +1,49 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1400 900" preserveAspectRatio="xMidYMid slice">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1400" y2="900" gradientUnits="userSpaceOnUse">
+      <stop stop-color="#1e3a8a" />
+      <stop offset=".55" stop-color="#2563eb" />
+      <stop offset="1" stop-color="#1d4ed8" />
+    </linearGradient>
+    <linearGradient id="glass" x1="0" y1="0" x2="0" y2="1">
+      <stop stop-color="#ffffff" stop-opacity=".16" />
+      <stop offset="1" stop-color="#ffffff" stop-opacity=".04" />
+    </linearGradient>
+    <pattern id="grid" width="70" height="70" patternUnits="userSpaceOnUse">
+      <path d="M70 0H0v70" fill="none" stroke="#ffffff" stroke-opacity=".08" stroke-width="1.4" />
+    </pattern>
+  </defs>
+  <rect width="1400" height="900" fill="url(#bg)" />
+  <rect width="1400" height="900" fill="url(#grid)" />
+  <circle cx="1090" cy="240" r="330" fill="#3b82f6" opacity=".28" />
+  <circle cx="240" cy="760" r="260" fill="#1e40af" opacity=".35" />
+  <g stroke="#93c5fd" stroke-width="2.4" fill="none" opacity=".55" stroke-linecap="round">
+    <path d="M120 180h150l40 40h120" />
+    <path d="M180 700h180l50-50h140" />
+    <path d="M980 760h190" />
+    <circle cx="120" cy="180" r="7" fill="#93c5fd" />
+    <circle cx="430" cy="220" r="7" fill="#bfdbfe" />
+    <circle cx="180" cy="700" r="7" fill="#93c5fd" />
+    <circle cx="550" cy="650" r="7" fill="#bfdbfe" />
+    <circle cx="980" cy="760" r="7" fill="#93c5fd" />
+  </g>
+  <g transform="translate(700 400)">
+    <rect x="-330" y="-190" width="660" height="380" rx="28" fill="url(#glass)" stroke="#ffffff" stroke-opacity=".35" stroke-width="2.4" />
+    <circle cx="-290" cy="-150" r="8" fill="#f87171" />
+    <circle cx="-262" cy="-150" r="8" fill="#fbbf24" />
+    <circle cx="-234" cy="-150" r="8" fill="#34d399" />
+    <rect x="-300" y="-110" width="240" height="14" rx="7" fill="#ffffff" opacity=".85" />
+    <rect x="-300" y="-78" width="330" height="12" rx="6" fill="#ffffff" opacity=".5" />
+    <rect x="-300" y="-52" width="270" height="12" rx="6" fill="#ffffff" opacity=".35" />
+    <g transform="translate(120 10)">
+      <path d="M-52 22c0-6 5-11 11-11h82c6 0 11 5 11 11s-5 11-11 11h-82c-6 0-11-5-11-11Z" fill="#fff" />
+      <path d="M-33 11c-1-15 2-30 8-43 2.5-5.3 8-8.6 13.8-8.6h22.4c5.8 0 11.3 3.3 13.8 8.6 6 13 9 28 8 43H-33Z" fill="#fff" />
+      <path d="M-31 -10h58" stroke="#2563eb" stroke-width="9" stroke-linecap="round" />
+    </g>
+    <rect x="-300" y="60" width="120" height="70" rx="12" fill="#ffffff" opacity=".22" />
+    <rect x="-160" y="60" width="120" height="70" rx="12" fill="#ffffff" opacity=".22" />
+    <rect x="-20" y="60" width="120" height="70" rx="12" fill="#ffffff" opacity=".22" />
+    <rect x="120" y="60" width="150" height="70" rx="12" fill="#ffffff" opacity=".3" />
+    <path d="M150 95h90M150 112h64" stroke="#fff" stroke-width="7" stroke-linecap="round" opacity=".85" />
+  </g>
+</svg>

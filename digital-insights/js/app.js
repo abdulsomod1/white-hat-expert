@@ -2,19 +2,15 @@ const $ = (selector, root = document) => root.querySelector(selector);
 const $$ = (selector, root = document) => [...root.querySelectorAll(selector)];
 
 const avatars = [
-  "https://i.pravatar.cc/160?img=32","https://i.pravatar.cc/160?img=47",
-  "https://i.pravatar.cc/160?img=5","https://i.pravatar.cc/160?img=11",
-  "https://i.pravatar.cc/160?img=25","https://i.pravatar.cc/160?img=49"
+  "assets/avatars/a1.svg","assets/avatars/a2.svg",
+  "assets/avatars/a3.svg","assets/avatars/a4.svg",
+  "assets/avatars/a5.svg","assets/avatars/a6.svg"
 ];
 const sampleImages = [
-  "https://images.unsplash.com/photo-1497366754035-f200968a6e72?auto=format&fit=crop&w=900&q=85",
-  "https://images.unsplash.com/photo-1497366811353-6870744d04b2?auto=format&fit=crop&w=900&q=85",
-  "https://images.unsplash.com/photo-1524758631624-e2822e304c36?auto=format&fit=crop&w=900&q=85",
-  "https://images.unsplash.com/photo-1497366216548-37526070297c?auto=format&fit=crop&w=900&q=85",
-  "https://images.unsplash.com/photo-1497366412874-3415097a27e7?auto=format&fit=crop&w=900&q=85",
-  "https://images.unsplash.com/photo-1497215842964-222b430dc094?auto=format&fit=crop&w=900&q=85",
-  "https://images.unsplash.com/photo-1497215728101-856f4ea42174?auto=format&fit=crop&w=900&q=85",
-  "https://images.unsplash.com/photo-1497366858526-0766cadbe8fa?auto=format&fit=crop&w=900&q=85"
+  "assets/media/m1.svg","assets/media/m2.svg",
+  "assets/media/m3.svg","assets/media/m4.svg",
+  "assets/media/m5.svg","assets/media/m6.svg",
+  "assets/media/m7.svg","assets/media/m8.svg"
 ];
 
 window.DI = {

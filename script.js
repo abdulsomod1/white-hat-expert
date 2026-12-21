@@ -61,50 +61,54 @@ if (mainContent && !document.querySelector("#contact")) {
     <section class="contact-section" id="contact">
       <div class="contact-orb contact-orb-one" aria-hidden="true"></div>
       <div class="contact-orb contact-orb-two" aria-hidden="true"></div>
-      <div class="contact-content reveal">
-        <p class="eyebrow eyebrow-light"><span class="eyebrow-dot"></span> YOUR NEXT STEP STARTS HERE</p>
-        <h2>Let’s make your<br /><span>digital world safer.</span></h2>
-        <p>Reach out directly through the channel that works best for you. We’ll point you toward responsible, authorized support.</p>
-        <div class="contact-options" aria-label="Contact Cyberlensgroup">
+      <div class="contact-grid reveal">
+        <div class="contact-intro">
+          <p class="eyebrow eyebrow-light"><span class="eyebrow-dot"></span> YOUR NEXT STEP STARTS HERE</p>
+          <h2>Let’s make your<br /><span>digital world safer.</span></h2>
+          <p class="contact-lead">Reach out through the channel that works best for you. Every request is handled in confidence by our professional team.</p>
+        <div class="contact-options" aria-label="Contact White Hat Expert">
           <a class="contact-method" href="mailto:Cyberlens.group.support@gmail.com">
             <span class="contact-method-icon icon-email" aria-hidden="true">@</span>
             <span class="contact-method-copy"><strong>Email</strong><small>Send us an email</small></span>
-            <span class="method-arrow" aria-hidden="true">↗</span>
           </a>
           <a class="contact-method" href="tel:+13054646467">
             <span class="contact-method-icon icon-phone" aria-hidden="true">☎</span>
             <span class="contact-method-copy"><strong>Call</strong><small>Call our team</small></span>
-            <span class="method-arrow" aria-hidden="true">↗</span>
           </a>
           <a class="contact-method" href="https://wa.me/13054646467" target="_blank" rel="noopener noreferrer">
             <span class="contact-method-icon icon-whatsapp" aria-hidden="true">WA</span>
             <span class="contact-method-copy"><strong>WhatsApp</strong><small>Message our team</small></span>
-            <span class="method-arrow" aria-hidden="true">↗</span>
           </a>
           <a class="contact-method" href="https://signal.me/#p/+13054646467" target="_blank" rel="noopener noreferrer">
             <span class="contact-method-icon icon-signal" aria-hidden="true">S</span>
             <span class="contact-method-copy"><strong>Signal</strong><small>Message our team</small></span>
-            <span class="method-arrow" aria-hidden="true">↗</span>
           </a>
           <a class="contact-method" href="https://t.me/+13054646467" target="_blank" rel="noopener noreferrer">
             <span class="contact-method-icon icon-telegram" aria-hidden="true">TG</span>
             <span class="contact-method-copy"><strong>Telegram</strong><small>Message our team</small></span>
-            <span class="method-arrow" aria-hidden="true">↗</span>
           </a>
         </div>
+          <p class="contact-safety-note"><span class="safety-icon" aria-hidden="true">✓</span> We provide spying and recovery services within legal boundaries.</p>
+        </div>
+
         <form class="request-form" id="request-form">
           <div class="request-form-heading">
-            <h3>Request a consultation</h3>
-            <p>Select the lawful support you’re looking for and we’ll prepare an email draft.</p>
+            <span class="request-form-icon" aria-hidden="true">✉</span>
+            <div>
+              <h3>Request a consultation</h3>
+              <p>Select the lawful support you’re looking for and we’ll prepare an email draft.</p>
+            </div>
           </div>
-          <label>
-            <span>Your name</span>
-            <input type="text" name="name" autocomplete="name" placeholder="Name" required />
-          </label>
-          <label>
-            <span>Email address</span>
-            <input type="email" name="email" autocomplete="email" placeholder="you@example.com" required />
-          </label>
+          <div class="form-row">
+            <label>
+              <span>Your name</span>
+              <input type="text" name="name" autocomplete="name" placeholder="Full name" required />
+            </label>
+            <label>
+              <span>Email address</span>
+              <input type="email" name="email" autocomplete="email" placeholder="you@example.com" required />
+            </label>
+          </div>
           <label class="request-service">
             <span>Service requested</span>
             <select name="service" required>
@@ -118,10 +122,10 @@ if (mainContent && !document.querySelector("#contact")) {
           </label>
           <label class="request-message">
             <span>How can we help?</span>
-            <textarea name="message" rows="3" maxlength="1000" placeholder="Briefly describe your concern." required></textarea>
+            <textarea name="message" rows="4" maxlength="1000" placeholder="Briefly describe your concern." required></textarea>
           </label>
           <button type="submit" class="button button-primary request-submit">Continue in email <span aria-hidden="true">↗</span></button>
-          <p class="request-privacy">This opens a prefilled email draft; the website does not send or store your request. Never include passwords, recovery phrases, verification codes, or sensitive identification or financial details.</p>
+          <p class="request-privacy">This opens a prefilled draft in your email app; the website does not send or store it. Never include passwords, recovery phrases, verification codes, or other sensitive ID details.</p>
           <p class="request-feedback" id="request-feedback" role="status" aria-live="polite"></p>
         </form>
       </div>
@@ -152,7 +156,7 @@ if (requestForm) {
     event.preventDefault();
 
     const formData = new FormData(event.currentTarget);
-    const subject = `Cyberlensgroup consultation: ${formData.get("service")}`;
+    const subject = `White Hat Expert consultation: ${formData.get("service")}`;
     const body = [
       `Name: ${formData.get("name")}`,
       `Reply email: ${formData.get("email")}`,
