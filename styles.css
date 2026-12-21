@@ -200,7 +200,8 @@ h2 { margin-bottom: 0; color: var(--navy); font-size: clamp(34px,4vw,47px); font
 .contact-orb-two { right: -220px; bottom: -340px; }
 
 .wallet-guide { max-width: 860px; }
-.wallet-guide-header { margin-bottom: 38px; }
+.wallet-guide-header { position: relative; margin-bottom: 38px; padding-left: 22px; }
+.wallet-guide-header::before { position: absolute; top: 4px; bottom: 4px; left: 0; width: 6px; border-radius: 6px; content: ""; background: linear-gradient(180deg,#2563eb,#0e947e); }
 .wallet-guide-header .eyebrow { margin-bottom: 16px; }
 .wallet-guide-header h1 { margin-bottom: 18px; font-size: clamp(38px,5vw,58px); }
 .wallet-guide-lead { max-width: 760px; color: #53687d; font-size: 19px; line-height: 1.75; }
@@ -209,10 +210,24 @@ h2 { margin-bottom: 0; color: var(--navy); font-size: clamp(34px,4vw,47px); font
 .wallet-guide-content h3 { margin: 26px 0 8px; color: var(--navy); font-size: 21px; }
 .wallet-guide-content ul, .wallet-guide-content ol { padding-left: 26px; }
 .wallet-guide-content li { margin: 0 0 12px; padding-left: 4px; }
-.question-guide-list a { display: flex; align-items: center; justify-content: space-between; gap: 14px; padding: 13px 15px; border: 1px solid var(--line); border-radius: 7px; color: #2563eb; background: #fff; font-weight: 600; text-decoration: underline; text-underline-offset: 3px; transition: border-color .2s ease,background .2s ease; }
-.question-guide-list a::after { flex: 0 0 auto; color: var(--blue); content: "↗"; text-decoration: none; }
-.question-guide-list a:hover { border-color: #a9c7e4; background: #f6fafe; }
-.question-guide-list a:focus-visible { outline: 3px solid rgba(37,99,235,.3); outline-offset: 2px; }
+.question-guide-list { display: grid; gap: 10px; margin: 18px 0 44px; padding: 0 !important; list-style: none; counter-reset: guide; }
+.question-guide-list li { counter-increment: guide; margin: 0 !important; padding-left: 0 !important; }
+.question-guide-list--blue { --cat: #2563eb; --cat-soft: #eaf3ff; }
+.question-guide-list--teal { --cat: #0e947e; --cat-soft: #e5f8f3; }
+.question-guide-list--violet { --cat: #6d4dc4; --cat-soft: #f1edfb; }
+.question-guide-list--orange { --cat: #d97706; --cat-soft: #fdf3e3; }
+.question-guide-list a { display: flex; align-items: center; gap: 14px; padding: 14px 16px; border: 1px solid #e7edf1; border-radius: 13px; color: var(--navy); background: #fff; font-weight: 600; text-decoration: none; transition: transform .2s ease,border-color .2s ease,box-shadow .2s ease; }
+.question-guide-list a::before { content: counter(guide,decimal-leading-zero); display: grid; width: 36px; height: 36px; flex: 0 0 36px; place-items: center; border-radius: 10px; color: var(--cat,#2563eb); background: var(--cat-soft,#eaf3ff); font-size: 12px; font-weight: 800; letter-spacing: .3px; }
+.question-guide-list a::after { flex: 0 0 auto; margin-left: 4px; color: var(--cat,#2563eb); content: "→"; font-weight: 700; transition: transform .2s ease; }
+.question-guide-list a:hover { transform: translateY(-2px); border-color: var(--cat,#2563eb); box-shadow: 0 12px 26px rgba(18,55,77,.08); }
+.question-guide-list a:hover::after { transform: translateX(3px); }
+.question-guide-list a:focus-visible { outline: 3px solid rgba(37,99,235,.32); outline-offset: 2px; }
+.guide-h2 { position: relative; padding-left: 18px; }
+.guide-h2::before { position: absolute; left: 0; top: .14em; bottom: .14em; width: 6px; border-radius: 6px; content: ""; background: var(--cat,#2563eb); }
+.guide-h2--blue { --cat: #2563eb; }
+.guide-h2--teal { --cat: #0e947e; }
+.guide-h2--violet { --cat: #6d4dc4; }
+.guide-h2--orange { --cat: #d97706; }
 .wallet-guide-callout { margin: 30px 0; padding: 22px 24px; border-left: 4px solid var(--teal); border-radius: 0 8px 8px 0; color: #29455c; background: #eef9f6; }
 .wallet-guide-callout strong { color: var(--navy); }
 .wallet-guide-links { display: grid; gap: 12px; margin: 20px 0; padding: 22px; border: 1px solid var(--line); border-radius: 8px; background: #f9fbfc; }
@@ -224,11 +239,19 @@ h2 { margin-bottom: 0; color: var(--navy); font-size: clamp(34px,4vw,47px); font
 .wallet-guide-faq details p { margin: 0 0 20px; }
 .wallet-guide-footer { margin-top: 48px; padding-top: 26px; border-top: 1px solid var(--line); }
 .wallet-guide-footer p { font-size: 15px; }
-.resource-grid { display: grid; grid-template-columns: repeat(3,minmax(0,1fr)); gap: 16px; }
-.resource-card { padding: 24px; border: 1px solid #e7edf1; border-radius: 8px; background: #fff; transition: transform .2s ease,box-shadow .2s ease; }
-.resource-card:hover { transform: translateY(-3px); box-shadow: 0 12px 26px rgba(18,55,77,.07); }
-.resource-card h3 { margin-bottom: 10px; color: var(--navy); font-size: 19px; }
+.resource-grid { display: grid; grid-template-columns: repeat(3,minmax(0,1fr)); gap: 18px; }
+.resource-card { position: relative; padding: 26px 25px 24px; border: 1px solid #e7edf1; border-radius: 16px; background: #fff; transition: transform .25s ease,box-shadow .25s ease,border-color .25s ease; }
+.resource-card::before { position: absolute; top: 0; left: 22px; right: 22px; height: 4px; border-radius: 0 0 5px 5px; content: ""; background: var(--card-accent,#2563eb); opacity: .9; }
+.resource-card--blue { --card-accent: #2563eb; --card-soft: #eaf3ff; }
+.resource-card--teal { --card-accent: #0e947e; --card-soft: #e5f8f3; }
+.resource-card--violet { --card-accent: #6d4dc4; --card-soft: #f1edfb; }
+.resource-card:hover { transform: translateY(-5px); border-color: var(--card-accent,#2563eb); box-shadow: 0 16px 34px rgba(18,55,77,.1); }
+.resource-index { position: absolute; top: 22px; right: 22px; color: var(--card-accent,#2563eb); font-size: 12px; font-weight: 800; letter-spacing: .5px; }
+.resource-icon { display: grid; width: 46px; height: 46px; margin: 20px 0 14px; place-items: center; border-radius: 12px; color: var(--card-accent,#2563eb); background: var(--card-soft,#eaf3ff); font-size: 20px; }
+.resource-tag { display: block; margin-bottom: 8px; color: var(--card-accent,#2563eb); font-size: 11px; font-weight: 800; letter-spacing: 1.4px; }
+.resource-card h3 { margin-bottom: 10px; padding-right: 42px; color: var(--card-accent,#2563eb); font-size: 19px; }
 .resource-card p { min-height: 76px; margin-bottom: 18px; color: #53687d; font-size: 15px; line-height: 1.7; }
+.resource-more { display: flex; justify-content: center; margin-top: 34px; }
 
 .site-footer { display: flex; min-height: 90px; align-items: center; justify-content: space-between; gap: 24px; padding: 20px max(calc((100vw - 1200px) / 2), 5.2vw); background: #fff; }
 .footer-brand { font-size: 15px; }
