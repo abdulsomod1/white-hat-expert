@@ -174,3 +174,60 @@ if (requestForm) {
     window.location.href = mailto;
   });
 }
+
+const imageModal = document.querySelector("#imageModal");
+const imageModalImg = document.querySelector("#imageModalImg");
+const imageModalClose = document.querySelector("#imageModalClose");
+const imageModalPrev = document.querySelector("#imageModalPrev");
+const imageModalNext = document.querySelector("#imageModalNext");
+const imageModalCaption = document.querySelector("#imageModalCaption");
+
+const zoomableImages = document.querySelectorAll(".zoomable");
+let currentIndex = 0;
+const imageSources = Array.from(zoomableImages).map(img => img.src);
+
+if (imageModal && imageModalImg && imageModalClose && imageModalPrev && imageModalNext) {
+  const openModal = (index) => {
+    currentIndex = index;
+    imageModalImg.src = imageSources[currentIndex];
+    imageModalCaption.textContent = zoomableImages[currentIndex].alt;
+    imageModal.classList.add("open");
+    document.body.style.overflow = "hidden";
+  };
+
+  const closeModal = () => {
+    imageModal.classList.remove("open");
+    document.body.style.overflow = "";
+  };
+
+  const showPrev = () => {
+    currentIndex = (currentIndex - 1 + imageSources.length) % imageSources.length;
+    imageModalImg.src = imageSources[currentIndex];
+    imageModalCaption.textContent = zoomableImages[currentIndex].alt;
+  };
+
+  const showNext = () => {
+    currentIndex = (currentIndex + 1) % imageSources.length;
+    imageModalImg.src = imageSources[currentIndex];
+    imageModalCaption.textContent = zoomableImages[currentIndex].alt;
+  };
+
+  zoomableImages.forEach((img, index) => {
+    img.addEventListener("click", () => openModal(index));
+  });
+
+  imageModalClose.addEventListener("click", closeModal);
+  imageModalPrev.addEventListener("click", showPrev);
+  imageModalNext.addEventListener("click", showNext);
+
+  imageModal.addEventListener("click", (e) => {
+    if (e.target === imageModal) closeModal();
+  });
+
+  document.addEventListener("keydown", (e) => {
+    if (!imageModal.classList.contains("open")) return;
+    if (e.key === "Escape") closeModal();
+    if (e.key === "ArrowLeft") showPrev();
+    if (e.key === "ArrowRight") showNext();
+  });
+}
