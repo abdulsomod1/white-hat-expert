@@ -7,7 +7,7 @@
   </defs>
   <rect width="600" height="400" fill="#f8fafc" rx="12" />
   <rect x="20" y="20" width="560" height="60" fill="url(#grad3)" rx="8" />
-  <text x="40" y="50" font-family="Inter, sans-serif" font-size="16" font-weight="700" fill="#ffffff">White Hat Expert Support</text>
+  <text x="40" y="50" font-family="Inter, sans-serif" font-size="16" font-weight="700" fill="#ffffff">White Hat Expert Pro Support</text>
   <text x="40" y="72" font-family="Inter, sans-serif" font-size="12" fill="rgba(255,255,255,.9)">Blackmail Response - Online Extortion</text>
   <rect x="20" y="120" width="320" height="70" fill="#e2e8f0" rx="10" />
   <text x="40" y="145" font-family="Inter, sans-serif" font-size="13" fill="#1e293b">Someone is threatening to release private images.</text>
@@ -20,3 +20,4 @@
   <rect x="20" y="320" width="560" height="40" fill="#f1f5f9" rx="8" />
   <text x="40" y="342" font-family="Inter, sans-serif" font-size="12" fill="#64748b">Resolved • 1 day ago • Verified client</text>
 </svg>
+

@@ -21,3 +21,4 @@ function initAnalyticsCharts(){
   makeChart("analyticsLineChart","line",{labels:["Week 1","Week 2","Week 3","Week 4"],datasets:[{data:[260,340,310,420],borderColor:"#28bec9",backgroundColor:"rgba(40,190,201,.1)",fill:true,tension:.35}]});
   makeChart("analyticsMonthlyChart","bar",{labels:["Jul","Aug","Sep","Oct","Nov","Dec"],datasets:[{data:[820,940,880,1080,1170,1284],backgroundColor:"#806fd1",borderRadius:4}]});
 }
+

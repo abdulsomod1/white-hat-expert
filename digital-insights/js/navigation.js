@@ -26,3 +26,4 @@ document.addEventListener("click", event => {
 });
 
 window.addEventListener("DOMContentLoaded", () => setActivePage("overview"));
+

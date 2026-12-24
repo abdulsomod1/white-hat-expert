@@ -115,3 +115,4 @@ document.addEventListener("pagechange",event=>{
   if(page==="locations")initHistoryMap();
   if(page==="analytics")setTimeout(initAnalyticsCharts,50);
 });
+

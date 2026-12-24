@@ -20,3 +20,4 @@ function bindPageActions(){
   if($("#settingsSignOut"))$("#settingsSignOut").addEventListener("click",()=>DI.toast("Demonstration sign-out confirmed"));
   if($("#clearPreferences"))$("#clearPreferences").addEventListener("click",()=>{localStorage.removeItem("digitalInsightsPreferences");document.body.classList.remove("dark");DI.toast("Local demonstration preferences cleared")});
 }
+

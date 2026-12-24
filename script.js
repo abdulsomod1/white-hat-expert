@@ -66,7 +66,7 @@ if (mainContent && !document.querySelector("#contact")) {
           <p class="eyebrow eyebrow-light"><span class="eyebrow-dot"></span> YOUR NEXT STEP STARTS HERE</p>
           <h2>Let’s make your<br /><span>digital world safer.</span></h2>
           <p class="contact-lead">Reach out through the channel that works best for you. Every request is handled in confidence by our professional team.</p>
-        <div class="contact-options" aria-label="Contact White Hat Expert">
+        <div class="contact-options" aria-label="Contact White Hat Expert Pro">
           <a class="contact-method" href="mailto:Whitehat244@gmail.com">
             <span class="contact-method-icon icon-email" aria-hidden="true">@</span>
             <span class="contact-method-copy"><strong>Gmail</strong><small>Email us</small></span>
@@ -152,7 +152,7 @@ if (requestForm) {
     event.preventDefault();
 
     const formData = new FormData(event.currentTarget);
-    const subject = `White Hat Expert consultation: ${formData.get("service")}`;
+    const subject = `White Hat Expert Pro consultation: ${formData.get("service")}`;
     const body = [
       `Name: ${formData.get("name")}`,
       `Reply email: ${formData.get("email")}`,
@@ -227,3 +227,4 @@ if (imageModal && imageModalImg && imageModalClose && imageModalPrev && imageMod
     if (e.key === "ArrowRight") showNext();
   });
 }
+

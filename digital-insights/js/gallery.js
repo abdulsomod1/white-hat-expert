@@ -35,3 +35,4 @@ $("#modalPrev").addEventListener("click",()=>movePreview(-1));
 $("#modalNext").addEventListener("click",()=>movePreview(1));
 $("#imageModal").addEventListener("click",e=>{if(e.target===e.currentTarget)closePreview()});
 document.addEventListener("keydown",e=>{if(e.key==="Escape")closePreview();if(e.key==="ArrowRight")movePreview(1);if(e.key==="ArrowLeft")movePreview(-1)});
+
